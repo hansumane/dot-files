@@ -1,0 +1,35 @@
+[bar.default]
+center = [ "weather", "spacer_2", "clock" ]
+end = [
+    "media",
+    "tray",
+    "keyboard_layout",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+
+[control_center.calendar]
+show_week_numbers = true
+
+[shell.screenshot]
+confirm_region = true
+filename_pattern = "Screenshot_%Y%m%d_%H%M%S"
+show_region_dimensions = false
+
+[theme]
+builtin = "Catppuccin"
+mode = "dark"
+source = "builtin"
+
+[widget.media]
+enabled = false
+
+[widget.spacer_2]
+type = "spacer"
